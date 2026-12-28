@@ -1,0 +1,4 @@
+[mcp_servers.context-mode]
+command = "node"
+args = ["C:/projects/helpmetofeedmyself/.codex/tools/mcp/node_modules/context-mode/server.mjs", "--agent", "codex"]
+cwd = "C:/projects/helpmetofeedmyself"
